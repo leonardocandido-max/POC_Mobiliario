@@ -1,0 +1,36 @@
+{
+  "entities": {
+    "asset_dictionary": {
+      "title": "Asset Dictionary Category",
+      "description": "Categories for ground asset vision detection and calibration",
+      "type": "object",
+      "properties": {
+        "category": { "type": "string" },
+        "heightRange": { "type": "string" },
+        "dimensionsRef": { "type": "string" },
+        "typicalLocation": { "type": "string" },
+        "visibilityRule": { "type": "string" },
+        "variations": { "type": "array", "items": { "type": "string" } },
+        "visualCues": { "type": "array", "items": { "type": "string" } },
+        "updatedAt": { "type": "string" },
+        "updatedBy": { "type": "string" }
+      },
+      "required": ["category"]
+    },
+    "user_sessions": {
+      "title": "User Operator Session",
+      "description": "Store and Operator context attached to Microsoft SSO login",
+      "type": "object",
+      "properties": {
+        "operator_id": { "type": "string" },
+        "operator_email": { "type": "string" },
+        "operator_name": { "type": "string" },
+        "store_id": { "type": "string" },
+        "store_name": { "type": "string" },
+        "role": { "type": "string" },
+        "last_login": { "type": "string" }
+      },
+      "required": ["operator_id", "store_id"]
+    }
+  }
+}

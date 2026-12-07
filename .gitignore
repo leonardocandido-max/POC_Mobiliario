@@ -1,0 +1,31 @@
+# Node / Build outputs
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+*.log
+
+# Local environment & secrets
+.env
+.env.*
+!.env.sample
+
+# Local uploaded media (keep directory placeholder)
+uploads/*
+!uploads/.gitkeep
+
+# Terraform state & local vars
+.terraform/
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/*.tfvars
+!terraform/*.tfvars.example
+terraform/.terraform.lock.hcl
+*.tfplan
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

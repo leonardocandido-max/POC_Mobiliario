@@ -1,0 +1,14 @@
+.git
+.github
+.env*
+.terraform
+node_modules
+dist
+terraform
+scripts
+docs
+uploads/*
+!uploads/.gitkeep
+*.log
+*.map
+.DS_Store
